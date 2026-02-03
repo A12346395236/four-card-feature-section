@@ -1,0 +1,176 @@
+﻿/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    background-color: hsl(0, 0%, 98%);
+    color: hsl(229, 6%, 66%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 32px;
+}
+
+/* Container */
+.container {
+    max-width: 1110px;
+    width: 100%;
+}
+
+/* Header Section */
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.title-light {
+    font-size: 24px;
+    font-weight: 200;
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 1px;
+}
+
+.title-bold {
+    font-size: 24px;
+    font-weight: 600;
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 16px;
+}
+
+.description {
+    max-width: 540px;
+    margin: 0 auto;
+    line-height: 1.7;
+    color: hsl(229, 6%, 66%);
+}
+
+/* Cards Grid */
+.cards-grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: 1fr;
+}
+
+/* Card Styles */
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 28px;
+    box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.5);
+    border-top: 4px solid;
+    position: relative;
+}
+
+    .card h3 {
+        font-size: 20px;
+        font-weight: 600;
+        color: hsl(234, 12%, 34%);
+        margin-bottom: 6px;
+    }
+
+    .card p {
+        font-size: 13px;
+        line-height: 1.8;
+        color: hsl(229, 6%, 66%);
+        margin-bottom: 33px;
+    }
+
+    .card img {
+        display: block;
+        margin-left: auto;
+        width: 57px;
+        height: 57px;
+    }
+
+/* Card Border Colors */
+.card-cyan {
+    border-top-color: hsl(180, 62%, 55%);
+}
+
+.card-red {
+    border-top-color: hsl(0, 78%, 62%);
+}
+
+.card-orange {
+    border-top-color: hsl(34, 97%, 64%);
+}
+
+.card-blue {
+    border-top-color: hsl(212, 86%, 64%);
+}
+
+/* Tablet Styles */
+@media screen and (min-width: 768px) {
+    .title-light,
+    .title-bold {
+        font-size: 36px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+.attribution {
+    margin-top: 50px;
+}
+
+/* Desktop Styles */
+@media screen and (min-width: 1024px) {
+    body {
+        padding: 25px 32px;
+    }
+
+    .header {
+        margin-bottom: 20px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        align-items: center;
+    }
+
+    /* Special positioning for desktop layout */
+    .card-cyan {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        align-self: center;
+    }
+
+    .card-red {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .card-orange {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .card-blue {
+        grid-column: 3;
+        grid-row: 1 / 3;
+        align-self: center;
+    }
+
+    .card {
+        max-width: 350px;
+    }
+}
+
+/* Large Desktop */
+@media screen and (min-width: 1440px) {
+    .cards-grid {
+        max-width: 1110px;
+        margin: 0 auto;
+    }
+}
